@@ -23,7 +23,7 @@ PRIMER PESO acompaña a personas que empiezan a vender: ayuda a convertir una id
 | Experiencia y diseño · 15% | [Presentación y video](https://moenchi.studio/primer-peso/presentacion/) muestran el recorrido; [producto](https://moenchi.studio/primerpeso/) permite explorarlo. |
 | Originalidad · 15% | Momo acompaña la definición de una oferta y conecta esa conversación con un pedido y una prueba CoDi. |
 
-**Alcance de esta guía:** enlaces y mapa de lectura añadidos el 16 de diciembre de 2026 para facilitar la consulta de materiales existentes. Las reglas indican que se evalúa la versión entregada al cierre; este mapa no modifica esa entrega ni acredita funcionalidades adicionales.
+**Actualización menor de documentación · 16 de diciembre de 2026:** se añadieron enlaces y un mapa de lectura de materiales existentes. No se modificó el código ni la funcionalidad del producto. Según las reglas, el Jurado evalúa la versión entregada al cierre; esta actualización no acredita funcionalidades adicionales.
 
 ---
 
