@@ -6,6 +6,25 @@ PRIMER PESO acompaña a personas que empiezan a vender: ayuda a convertir una id
 
 **[Abrir la demo de PRIMER PESO →](https://moenchi.studio/primerpeso/)**
 
+## Para conocer y verificar el proyecto
+
+- **[Ver la presentación y el video](https://moenchi.studio/primer-peso/presentacion/#video)** · Demostración del recorrido y del cobro CoDi.
+- **[Abrir el producto](https://moenchi.studio/primerpeso/)** · Calcula una oferta, crea un pedido y conoce a Momo.
+- **[Explorar el código y las pruebas](#qué-contiene-esta-muestra)** · Selección pública del proyecto.
+- **[Consultar las reglas oficiales y los criterios de evaluación](https://hackatonmexico.com/reglas)**.
+
+### Cómo se relaciona con los criterios
+
+| Criterio oficial | Dónde encontrar evidencia y alcance |
+| --- | --- |
+| CoDi y API de pey · 30% | [Video de la presentación](https://moenchi.studio/primer-peso/presentacion/#video) y [producto](https://moenchi.studio/primerpeso/): flujo de QR de prueba por $0.01 MXN. El centavo no liquida el pedido completo. |
+| Impacto y relevancia · 25% | El producto acompaña a personas que empiezan a vender: precio, costos y seguimiento del pedido. Es el problema que busca atender, no una cifra de impacto medida. |
+| Ejecución técnica · 15% | [Cálculo en centavos](public/activation-economics.js), [estados de pago](public/bank-status.js) y [pruebas sintéticas](test/). El servidor de pagos no está en esta selección. |
+| Experiencia y diseño · 15% | [Presentación y video](https://moenchi.studio/primer-peso/presentacion/) muestran el recorrido; [producto](https://moenchi.studio/primerpeso/) permite explorarlo. |
+| Originalidad · 15% | Momo acompaña la definición de una oferta y conecta esa conversación con un pedido y una prueba CoDi. |
+
+**Alcance de esta guía:** enlaces y mapa de lectura añadidos el 16 de diciembre de 2026 para facilitar la consulta de materiales existentes. Las reglas indican que se evalúa la versión entregada al cierre; este mapa no modifica esa entrega ni acredita funcionalidades adicionales.
+
 ---
 
 ## El recorrido
